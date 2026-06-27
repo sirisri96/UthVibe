@@ -1,0 +1,6 @@
+{
+  "appId": "com.uthvibe.app",
+  "appName": "UthVibe",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

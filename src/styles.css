@@ -1,0 +1,5 @@
+:root{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:#0f172a}
+body{margin:0;background:linear-gradient(135deg,#f8fafc 0%,#e6eefc 100%);min-height:100vh}
+.app{max-width:960px;margin:40px auto;padding:20px}
+.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,0.08)}
+.top h1{margin:0}
